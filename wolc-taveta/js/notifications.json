@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "n1",
+      "title": "New Sermon Series: Life to the Full",
+      "body": "Join us Sundays at 10:00 AM as we journey through John's Gospel — you can join any week.",
+      "date": "2026-08-21",
+      "url": "sermons.html"
+    },
+    {
+      "id": "n2",
+      "title": "Family Sunday & Lunch",
+      "body": "This coming Sunday, 30 Aug — combined family celebration followed by fellowship lunch. Bring a dish to share!",
+      "date": "2026-08-25",
+      "url": "services.html"
+    },
+    {
+      "id": "n3",
+      "title": "Water Project Milestone",
+      "body": "Test pumping was successful! Tap stands will be connected before the short rains. Thank you, partners.",
+      "date": "2026-08-18",
+      "url": "projects.html"
+    },
+    {
+      "id": "n4",
+      "title": "Prayer & Intercession Night",
+      "body": "Every Friday at 6:00 PM. Bring your needs and the nation before the Lord.",
+      "date": "2026-08-14",
+      "url": "services.html"
+    },
+    {
+      "id": "n5",
+      "title": "NEW: Choir Recording Session",
+      "body": "Choir members — recording for the new album this Saturday at 9:00 AM. Come ready!",
+      "date": "2026-08-22",
+      "url": "departments.html"
+    }
+  ]
+}
