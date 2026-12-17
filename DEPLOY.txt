@@ -1,14 +1,14 @@
 WORD OF LIFE CHURCH TAVETA - DEPLOY NOTES
 Upload the whole folder to Netlify (drag & drop or Git). Entry page: index.html. Design rules: DESIGN.md.
 
-Add yourself (not in the zip; pages fall back to green placeholders):
- - assets/logo.png, assets/favicon.ico
- - images/*.jpg (home-hero, about-hero, services-hero, gallery-*, dept-*, sermon-1..9, lead-*)
+images/ holds 37 ILLUSTRATED stand-ins (hills, sun, one gold icon per topic), not real photos.
+To use a real photo, save it with the SAME file name (e.g. images/home-hero.jpg) - it replaces the illustration.
+Best sizes: heroes 1920x1080, cards 1280x800, leaders (lead-*.jpg) 800x800 square portraits.
+Also add your own assets/logo.png (the gold cross shows until you do). assets/favicon.ico is included.
 
 Check before going live:
  1. Sunday 10:00 vs 10:30 and Friday prayer time are correct.
  2. Sermons "Coming up in the series" still lists August dates - update.
- 3. Add Facebook/Instagram links to the footer once the pages exist.
+ 3. Add Facebook/Instagram icons to the footer once the pages exist.
  4. Send a test contact form message and a WhatsApp chat.
-Navigation groups live in each page's <header> (About / Worship / Get Involved).
 Notifications: edit js/notifications.json.
